@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+swarm_memory.db
+gilgamesh_report_*.md
